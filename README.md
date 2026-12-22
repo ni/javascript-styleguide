@@ -47,6 +47,27 @@ Install the package for your corresponding language as a development dependency:
 
     Then follow the [Playwright configuration](#playwright-configuration) instructions.
 
+### ESLint version support
+
+The packages support ESLint 9 and ESLint 10. ESLint 9 is installed by default.
+
+To use ESLint 10, install it as a development dependency. The current release of `eslint-plugin-import` does not yet declare support for ESLint 10 in its peer dependencies ([import-js/eslint-plugin-import#3278](https://github.com/import-js/eslint-plugin-import/issues/3278)), so also add an [npm override](https://docs.npmjs.com/cli/configuring-npm/package-json#overrides) to your `package.json` to avoid `ERESOLVE` errors during install:
+
+```json
+{
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  },
+  "overrides": {
+    "eslint-plugin-import": {
+      "eslint": "$eslint"
+    }
+  }
+}
+```
+
+The configurations use [`@eslint/compat`](https://www.npmjs.com/package/@eslint/compat) so the `eslint-plugin-import` rules run correctly on ESLint 10. The override can be removed once `eslint-plugin-import` publishes a release that supports ESLint 10.
+
 ## Configuration
 
 After installing the lint configuration packages, determine if the project is using CommonJS or ES modules by default. ES modules will specify ["type": "module"](https://nodejs.org/api/packages.html#type) in `package.json`. The following configuration examples are ES modules. Use the file extension `mjs` for ES modules in CommonJS projects, e.g. `eslint.config.mjs` will be common for Angular.

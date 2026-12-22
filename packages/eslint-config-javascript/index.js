@@ -1,4 +1,5 @@
 import { defineConfig } from 'eslint/config';
+import { fixupPluginRules } from '@eslint/compat';
 import importPlugin from 'eslint-plugin-import';
 import stylisticPlugin from '@stylistic/eslint-plugin';
 import globals from 'globals';
@@ -13,6 +14,12 @@ import { strict } from './lib/strict.js';
 
 export { importNodeEsmConfig } from './lib/import-node-esm.js';
 export { restrictedImportPaths } from './lib/es6.js';
+
+// eslint-plugin-import 2.32.0 uses context and SourceCode APIs removed in ESLint 10.
+// Remove the shim once eslint-plugin-import publishes a release that supports ESLint 10.
+// See: https://github.com/import-js/eslint-plugin-import/issues/3278
+const compatibleImportPlugin = fixupPluginRules(importPlugin);
+
 export const javascriptConfig = defineConfig([
     stylisticPlugin.configs['disable-legacy'],
     bestPractices,
@@ -26,7 +33,7 @@ export const javascriptConfig = defineConfig([
     {
         plugins: {
             '@stylistic': stylisticPlugin,
-            import: importPlugin,
+            import: compatibleImportPlugin,
         },
         languageOptions: {
             ecmaVersion: 2022,

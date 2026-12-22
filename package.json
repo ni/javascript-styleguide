@@ -39,13 +39,18 @@
     "packages/eslint-config-angular",
     "packages/eslint-config-playwright",
     "tests/javascript",
+    "tests/javascript-eslint10",
     "tests/typescript",
+    "tests/typescript-eslint10",
     "tests/angular",
+    "tests/angular-eslint10",
     "tests/playwright",
+    "tests/playwright-eslint10",
     "tests/print-evaluated-rules"
   ],
   "devDependencies": {
-    "beachball": "^2.65.3"
+    "beachball": "^2.65.3",
+    "eslint": "^9.39.4"
   },
   "peerDependencies": {
     "typescript": "~5.9.3"
