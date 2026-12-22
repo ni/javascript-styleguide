@@ -1,7 +1,0 @@
-{
-  "type": "minor",
-  "comment": "Add support for ESLint 10",
-  "packageName": "@ni/eslint-config-javascript",
-  "email": "rajsite@users.noreply.github.com",
-  "dependentChangeType": "patch"
-}

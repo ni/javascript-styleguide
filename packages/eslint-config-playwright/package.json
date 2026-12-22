@@ -1,6 +1,6 @@
 {
   "name": "@ni/eslint-config-playwright",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "NI's Playwright ESLint Shareable Config",
   "type": "module",
   "main": "index.js",
@@ -37,8 +37,8 @@
     "!/eslint.config.js"
   ],
   "peerDependencies": {
-    "@ni/eslint-config-typescript": "^5.0.7",
-    "@ni/eslint-config-javascript": "^5.2.0",
+    "@ni/eslint-config-typescript": "^5.0.8",
+    "@ni/eslint-config-javascript": "^5.3.0",
     "eslint-plugin-playwright": "^2.12.0"
   }
 }

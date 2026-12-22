@@ -1,8 +1,16 @@
 # Change Log - @ni/eslint-config-javascript
 
-<!-- This log was last generated on Thu, 24 Sep 2026 14:45:16 GMT and should not be manually modified. -->
+<!-- This log was last generated on Tue, 22 Dec 2026 20:34:31 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 5.3.0
+
+Tue, 22 Dec 2026 20:34:31 GMT
+
+### Minor changes
+
+- Add support for ESLint 10 (rajsite@users.noreply.github.com)
 
 ## 5.2.0
 

@@ -1,8 +1,17 @@
 # Change Log - @ni/eslint-config-playwright
 
-<!-- This log was last generated on Wed, 18 Nov 2026 23:08:24 GMT and should not be manually modified. -->
+<!-- This log was last generated on Tue, 22 Dec 2026 20:34:31 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 2.1.1
+
+Tue, 22 Dec 2026 20:34:31 GMT
+
+### Patches
+
+- Bump @ni/eslint-config-typescript to v5.0.8
+- Bump @ni/eslint-config-javascript to v5.3.0
 
 ## 2.1.0
 
