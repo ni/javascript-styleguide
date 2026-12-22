@@ -35,6 +35,8 @@ The `/tests` folder contains different smoke tests for basic validation of the l
 
 The goal of the smoke tests is basic validation that the eslint configurations can be run in a project without error.
 
+The repository installs ESLint 9 by default. The `-eslint10` smoke tests (for example `tests/javascript-eslint10`) install ESLint 10 locally and lint the files of the corresponding smoke test to validate support for ESLint 10.
+
 ## Release workflow
 
 ### Creating a pull request

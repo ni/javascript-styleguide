@@ -36,8 +36,9 @@
     "!/eslint.config.js"
   ],
   "peerDependencies": {
+    "@eslint/compat": "^2.1.1",
     "@stylistic/eslint-plugin": "^5.10.0",
-    "eslint": "^9.39.4",
+    "eslint": "^9.39.4 || ^10.0.0",
     "eslint-plugin-import": "^2.32.0",
     "globals": "^17.6.0"
   }
